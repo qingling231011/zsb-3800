@@ -1,0 +1,7 @@
+{
+  "changelogUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/CHANGELOG.md",
+  "releaseNotes": "v1.0：新建专升本3800词网页版——以专升本700词 v3.10 为母版复制换词库，3875词按机构乱序版原顺序分39天（每天100个、Day39 75个），界面功能全保留，存档独立（ZSB3800_），发音先在线、语音包制作中。",
+  "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/index.html",
+  "webSha256": "4578db7de610463afed21873dc588b5fd0f1137cd74424caab829752af351743",
+  "webVersion": "1.0"
+}
