@@ -1,7 +1,13 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/CHANGELOG.md",
-  "releaseNotes": "v1.0：新建专升本3800词网页版——以专升本700词 v3.10 为母版复制换词库，3875词按机构乱序版原顺序分39天（每天100个、Day39 75个），界面功能全保留，存档独立（ZSB3800_），发音先在线、语音包制作中。",
+  "releaseNotes": "v1.1：离线语音资源包 v1 发布——3875词英美双音全覆盖（7704条），页面「下载资源包」可下载导入，导入后没网也能听、点读优先本地；词库/39天/存档不变。",
+  "voicePack": {
+    "sha256": "e3b46d862d6d1cf54affa81c1e48308ec2d0250747b0f0a1ac83814e086e3e61",
+    "size": 96671146,
+    "url": "https://github.com/qingling231011/zsb-3800/releases/download/voice-pack-v1/zsb3800-voice-pack-v1.zip",
+    "version": "1"
+  },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/index.html",
-  "webSha256": "4578db7de610463afed21873dc588b5fd0f1137cd74424caab829752af351743",
-  "webVersion": "1.0"
+  "webSha256": "ae3f9810043387415413381a5f34d2fc47aad078aacb76fc5aaa678eeb538505",
+  "webVersion": "1.1"
 }
