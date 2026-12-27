@@ -1,13 +1,13 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/CHANGELOG.md",
-  "releaseNotes": "v1.1：离线语音资源包 v1 发布——3875词英美双音全覆盖（7704条），页面「下载资源包」可下载导入，导入后没网也能听、点读优先本地；词库/39天/存档不变。",
+  "releaseNotes": "v1.2：检查确认问题全修——测验冷出题不再冻结、存档导出补学习事件日志/导入校验归属防串档、71词条释义词性音标修正、语音包v2（修Lost & Found/phone-booth美音、cold-blooded词头）。",
   "voicePack": {
-    "sha256": "e3b46d862d6d1cf54affa81c1e48308ec2d0250747b0f0a1ac83814e086e3e61",
-    "size": 96671146,
-    "url": "https://github.com/qingling231011/zsb-3800/releases/download/voice-pack-v1/zsb3800-voice-pack-v1.zip",
-    "version": "1"
+    "sha256": "3a50e35bba25157b333034b1d43f787fcc350ec4b4b37c77ad377560a054aab3",
+    "size": 96717552,
+    "url": "https://github.com/qingling231011/zsb-3800/releases/download/voice-pack-v2/zsb3800-voice-pack-v2.zip",
+    "version": "2"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/index.html",
-  "webSha256": "ae3f9810043387415413381a5f34d2fc47aad078aacb76fc5aaa678eeb538505",
-  "webVersion": "1.1"
+  "webSha256": "f645cd7d8bc565252e2a3d5d366146618d2f440c7a1e583819cb6af34461eeea",
+  "webVersion": "1.2"
 }
