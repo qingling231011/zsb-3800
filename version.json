@@ -1,6 +1,6 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/CHANGELOG.md",
-  "releaseNotes": "v1.2：检查确认问题全修——测验冷出题不再冻结、存档导出补学习事件日志/导入校验归属防串档、71词条释义词性音标修正、语音包v2（修Lost & Found/phone-booth美音、cold-blooded词头）。",
+  "releaseNotes": "v1.3：同步700词v3.11–v3.29——测验空格听发音/蓝框/词库单选直达、学习数据智能复习队列与练习时间间隔效果、日志迁IndexedDB扩容、出题自动读音记录与V键切换；3800词库/39天/存档/语音包v2不变，出题加速与防串档保留。",
   "voicePack": {
     "sha256": "3a50e35bba25157b333034b1d43f787fcc350ec4b4b37c77ad377560a054aab3",
     "size": 96717552,
@@ -8,6 +8,6 @@
     "version": "2"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/index.html",
-  "webSha256": "f645cd7d8bc565252e2a3d5d366146618d2f440c7a1e583819cb6af34461eeea",
-  "webVersion": "1.2"
+  "webSha256": "bb3129d207b813e74a7f738b9d8510d0e84f204a4aef261d085b209c17425b49",
+  "webVersion": "1.3"
 }
