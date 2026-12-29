@@ -1,6 +1,6 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/CHANGELOG.md",
-  "releaseNotes": "v1.4：同步700词v3.30–v3.53——测验回上一题整页翻题改自评、总结页去背诵当前词库、连读框选不暂停+P从框选重开、学习数据两层改版（总览四卡+详情折叠、按词八类、39天热力格点格弹窗三趋势、慢词榜/自评对照/错因分类/负荷曲线、自动读音开/关对比）、性能与布局优化；3875词/39天/存档/语音包v2不变，出题加速与防串档保留，词族迁移无派生词数据样本不足。",
+  "releaseNotes": "v1.5：同步700词v3.54——学习数据打开最顶端先是轮次组合详情并默认展开，总览/总评/队列/39天在其后；轮次详情去掉组合内按天拆分，每天情况只在39天热力格/点格弹窗看。3875词/39天/存档/语音包v2不变，出题加速与防串档保留。",
   "voicePack": {
     "sha256": "3a50e35bba25157b333034b1d43f787fcc350ec4b4b37c77ad377560a054aab3",
     "size": 96717552,
@@ -8,6 +8,6 @@
     "version": "2"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/index.html",
-  "webSha256": "21de99a3d0b7c016ccf88843cff53dadf01d9e3a05abfc1b6cca79ca508583c6",
-  "webVersion": "1.4"
+  "webSha256": "4d3c5cd1f62833bd8b392b32c999f5d80a4d39d9e43348ff4e000ef8bbc9bfed",
+  "webVersion": "1.5"
 }
