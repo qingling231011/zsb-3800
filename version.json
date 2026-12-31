@@ -1,6 +1,6 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/CHANGELOG.md",
-  "releaseNotes": "v1.5：同步700词v3.54——学习数据打开最顶端先是轮次组合详情并默认展开，总览/总评/队列/39天在其后；轮次详情去掉组合内按天拆分，每天情况只在39天热力格/点格弹窗看。3875词/39天/存档/语音包v2不变，出题加速与防串档保留。",
+  "releaseNotes": "v1.6：同步700词v3.55–v3.57——出题自动读音按钮显示与实际开关一致（存档关就显示关）；当前题没答完不能回上一题、未答时「上一题改自评」按钮不显示；没顺序连读时方向键框选当前页面最近的卡，空格恢复连读页面滚回当前卡。3875词/39天/存档/语音包v2不变，出题加速与防串档保留。",
   "voicePack": {
     "sha256": "3a50e35bba25157b333034b1d43f787fcc350ec4b4b37c77ad377560a054aab3",
     "size": 96717552,
@@ -8,6 +8,6 @@
     "version": "2"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/zsb-3800/main/index.html",
-  "webSha256": "4d3c5cd1f62833bd8b392b32c999f5d80a4d39d9e43348ff4e000ef8bbc9bfed",
-  "webVersion": "1.5"
+  "webSha256": "f75683bdc44ad745142cec97079a9c49a17bf2be8de3b5c89d00d49c1185846b",
+  "webVersion": "1.6"
 }
